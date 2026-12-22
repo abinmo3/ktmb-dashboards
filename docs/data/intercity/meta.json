@@ -1,1 +1,1 @@
-{"service": "intercity", "latest_date": "2026-12-20", "earliest_date": "2026-01-01", "days_available": 354, "generated_at": "2026-12-21 15:44 UTC", "source": "https://storage.data.gov.my/transportation/ktmb/intercity_2026.parquet"}
+{"service": "intercity", "latest_date": "2026-12-21", "earliest_date": "2026-01-01", "days_available": 355, "generated_at": "2026-12-22 14:19 UTC", "source": "https://storage.data.gov.my/transportation/ktmb/intercity_2026.parquet"}
